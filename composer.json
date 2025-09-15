@@ -33,9 +33,7 @@
   ],
   "minimum-stability": "beta",
   "require": {
-    "php": ">=8.0"
-  },
-  "provide": {
+    "php": ">=8.0",
     "ext-libsodium": "*",
     "ext-json": "*",
     "ext-zlib": "*"
